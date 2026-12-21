@@ -19,7 +19,7 @@ pipeline {
             steps {
                 git branch: 'main',
                     credentialsId: 'github-ssh',
-                    url: 'git@github.com:https://github.com/jananishreemurugan-234/Jenkins-Project-1.git'
+                    url: 'https://github.com/jananishreemurugan-234/Jenkins-Project-1.git'
             }
         }
 
